@@ -23,7 +23,7 @@ export function HeroSection() {
       <div className="absolute inset-0">
         <Image
           src="/images/hero.jpg"
-          alt="Авторские букеты — Флористика №1"
+          alt="Авторские букеты — Оптовая база цветов # 1"
           fill
           priority
           quality={80}
@@ -66,9 +66,9 @@ export function HeroSection() {
             className={`text-white/85 text-lg md:text-xl lg:text-2xl font-sans font-normal leading-relaxed mb-12 max-w-[640px] mx-auto ${isLoaded ? "animate-fade-in-up" : "opacity-0"}`}
             style={{ animationDelay: "0.45s" }}
           >
-            Авторские букеты от профессиональных флористов.
+            Розы от 149 ₽, хризантемы от 180 ₽.
             <br className="hidden md:block" />
-            Бесплатная доставка от 3 000 ₽
+            Доставка за 60 минут
           </p>
 
           {/* CTA */}

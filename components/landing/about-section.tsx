@@ -126,7 +126,7 @@ export function AboutSection() {
               <div className="relative -mt-6 z-10 w-[90%] mx-auto bg-white rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.08)] px-6 py-5 lg:px-8 lg:py-6">
                 <div className="grid grid-cols-3 gap-4 lg:gap-6">
                   <StatCounter value={150} suffix="+" label="букетов в наличии" trigger={isVisible} delay={0} />
-                  <StatCounter value={90} label="мин доставка" trigger={isVisible} delay={200} border />
+                  <StatCounter value={60} label="мин доставка" trigger={isVisible} delay={200} border />
                   <StatCounter value={3} label="бренда" trigger={isVisible} delay={400} />
                 </div>
               </div>

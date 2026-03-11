@@ -59,11 +59,8 @@ export function Navbar() {
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2 group z-50">
-              <span className="text-white font-serif font-bold text-xl md:text-2xl tracking-tight">
-                Ф
-              </span>
               <span className="text-white font-heading font-bold text-sm md:text-base tracking-tight">
-                Флористика №1
+                Оптовая база цветов # 1
               </span>
             </Link>
 

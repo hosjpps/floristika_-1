@@ -17,7 +17,7 @@ const steps = [
   {
     num: "02",
     title: "Оформите заказ",
-    description: "Напишите в WhatsApp, Telegram или позвоните. Укажите адрес, дату и время доставки.",
+    description: "Напишите в MAX, Telegram или позвоните. Укажите адрес, дату и время доставки.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-7 h-7">
         <path d="M9 11l3 3L22 4" />
@@ -38,8 +38,8 @@ const steps = [
   },
   {
     num: "04",
-    title: "Доставка за 90 мин",
-    description: "Курьер доставит букет в специальном термобоксе. Бесплатно по городу от 3 000 ₽.",
+    title: "Доставка за 60 мин",
+    description: "Курьер доставит букет по указанному адресу в удобное для вас время.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-7 h-7">
         <rect x="1" y="3" width="15" height="13" />
